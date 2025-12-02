@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.navigationHeading {
+    @apply hover:text-gray-300 transition text-sm lg:text-base cursor-pointer
+}
